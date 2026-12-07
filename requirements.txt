@@ -1,0 +1,7 @@
+# Python 3.13. Install with:  python -m pip install -r requirements.txt
+pdfplumber==0.11.11    # reads text and tables from PDFs (main extraction tool)
+pandas==3.1.2          # tables in Python, writing CSVs
+pytest==9.2.0          # validation tests
+psycopg[binary]==3.3.9 # connects Python to PostgreSQL (the loader and DB tests)
+# camelot-py           # fallback for tables pdfplumber can't read; add it when we first need it
+#                      # (it needs extra system software, so we don't install it yet)

@@ -1,0 +1,13 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Raw RBI PDFs: re-download them using the links in SOURCES.md
+data/raw_pdfs/*.pdf
+
+# Local database password
+.env
+
+# Personal project notes (kept local, not published)
+CLAUDE.md

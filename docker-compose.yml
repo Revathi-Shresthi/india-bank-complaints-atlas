@@ -1,0 +1,28 @@
+# PostgreSQL for the India Bank Complaints Atlas.
+#
+# Start:   docker compose up -d        (first time downloads the postgres:17 image)
+# Stop:    docker compose stop         (data is kept)
+# Delete:  docker compose down -v      (removes the container AND the data volume)
+#
+# The password comes from the .env file next to this one (not in git).
+# Port 5432 is opened only on 127.0.0.1, so only this laptop can connect.
+services:
+  db:
+    image: postgres:17
+    container_name: complaints_atlas_db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data   # the database files survive restarts
+      - ./sql:/sql:ro                     # lets psql inside the container run our .sql files
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  pgdata:

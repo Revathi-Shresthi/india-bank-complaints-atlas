@@ -1,0 +1,56 @@
+report,year,bank_group_as_printed,conversion_ratio_pct,label_bottom,source_table,source_page_pdf,source_page_printed
+2021-22,2020-21,Public Sector Banks,2.11,322.5,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2021-22,Public Sector Banks,1.93,324.1,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2020-21,Private Sector Banks,6.07,288.5,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2021-22,Private Sector Banks,3.51,310.5,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2020-21,Foreign Banks,6.95,280.9,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2021-22,Foreign Banks,4.13,305.1,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2020-21,Small Finance Banks,1.66,326.5,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2021-22,Small Finance Banks,1.78,325.3,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2020-21,Scheduled Payments Banks,13.77,222.2,Chart 1.9 Complaint Conversion Ratio,37,17
+2021-22,2021-22,Scheduled Payments Banks,7.41,276.9,Chart 1.9 Complaint Conversion Ratio,37,17
+2022-23,2020-21,Public Sector Banks,2.11,376.1,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2021-22,Public Sector Banks,1.93,377.7,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2022-23,Public Sector Banks,1.28,383.1,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2020-21,Private Sector Banks,6.07,342.7,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2021-22,Private Sector Banks,3.51,364.3,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2022-23,Private Sector Banks,2.76,370.6,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2020-21,Foreign Banks,6.95,335.2,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2021-22,Foreign Banks,4.13,359.0,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2022-23,Foreign Banks,4.04,359.8,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2020-21,Small Finance Banks,1.66,379.9,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2021-22,Small Finance Banks,1.78,378.8,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2022-23,Small Finance Banks,2.0,377.1,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2020-21,Scheduled Payments Banks,13.77,277.7,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2021-22,Scheduled Payments Banks,7.41,331.4,Chart 1.6: Complaint Conversion Ratio,28,15
+2022-23,2022-23,Scheduled Payments Banks,4.1,359.3,Chart 1.6: Complaint Conversion Ratio,28,15
+2023-24,2021-22,Public Sector Banks,1.93,302.0,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2022-23,Public Sector Banks,1.28,312.8,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2023-24,Public Sector Banks,1.62,307.1,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2021-22,Private Sector Banks,3.51,275.4,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2022-23,Private Sector Banks,2.76,288.0,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2023-24,Private Sector Banks,4.05,266.2,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2021-22,Foreign Banks,4.13,264.9,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2022-23,Foreign Banks,4.04,266.3,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2023-24,Foreign Banks,6.88,218.6,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2021-22,Small Finance Banks,1.78,304.3,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2022-23,Small Finance Banks,2.0,300.8,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2023-24,Small Finance Banks,3.32,278.5,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2021-22,Payments Banks,7.41,209.6,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2022-23,Payments Banks,4.1,265.4,Chart 1.10: Complaint Conversion Ratio,24,8
+2023-24,2023-24,Payments Banks,2.77,287.8,Chart 1.10: Complaint Conversion Ratio,24,8
+2024-25,2022-23,Public Sector Banks,1.28,647.8,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2023-24,Public Sector Banks,1.62,639.8,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2024-25,Public Sector Banks,1.61,640.2,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2022-23,Private Sector Banks,2.76,613.0,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2023-24,Private Sector Banks,4.05,582.5,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2024-25,Private Sector Banks,3.77,589.1,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2022-23,Foreign Banks,4.04,582.7,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2023-24,Foreign Banks,6.88,519.3,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2024-25,Foreign Banks,4.58,570.1,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2022-23,Small Finance Banks,2.0,631.0,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2023-24,Small Finance Banks,3.32,599.7,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2024-25,Small Finance Banks,4.45,573.1,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2022-23,Payments Banks,4.1,581.3,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2023-24,Payments Banks,2.77,612.7,Chart 1.12: Complaint Conversion Ratio,25,9
+2024-25,2024-25,Payments Banks,1.75,636.9,Chart 1.12: Complaint Conversion Ratio,25,9
